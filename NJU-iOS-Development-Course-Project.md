@@ -1,5 +1,5 @@
-#####Description
+Description
 This is the course project of iOS Development, 2019 Fall.
 
-#####Functions
+Functions
 To be added.
