@@ -9,8 +9,28 @@
 **PPT修正器** 功能为根据拍摄ppt的时间和课程表，自动将获取的ppt保存到对应课程的笔记本，课程笔记本可导出为pdf文件。  
 **PPT修正器** 分为三个界面:
 ### 拍摄界面
-拍摄基础界面如下
+* 拍摄基础界面  
+中间区域为图片预览区，显示修正过后的图片;下方为选择照片按钮，可以拍摄或从图片库选择图片;  
+上方标签标识了当前课程信息;右上角 **Save** 按钮用于保存图片到笔记本;  
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/1.jpg" width="200">  
 
+* 修正图片  
+> Warning:   
+修正图片功能目前无法做到准确修正出所有图片，在未命名笔记本中提供了两个可以正确修正的图片样例
+
+通过 **Take Photo** 按钮选择图片
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/2.jpg" width="200">  
+
+图片会根据 **Vision** 框架识别出的矩形进行修正，下图是修正前后对比:
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/4.jpeg" width="200">  
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/3.jpg" width="200">  
+
+
+如果给定图片中没有检测到ppt，则会保持原样并提示
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/5.jpg" width="200">  
 
 ### 笔记本界面
 笔记本基础界面如下
