@@ -55,3 +55,32 @@
 
 ### 课程表
 课程表基础界面如下
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/10.jpg" width="200"> 
+
+按照NJU课程表进行了如下设置:
+1. 每周五天，每天共11节课  
+2. 每节课的开始时间分别为 8:00 9:00 10:00 11:00 14:00 15:00 16:00 18:30 19:30 20:30  
+
+* 添加课程 
+点击右上角的 **+** 按钮，弹出添加课程界面，按照提示输入课程信息即可添加课程
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/11.jpg" width="200">  
+
+若输入信息错误，则会弹出相应的错误提示
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/add_wrong_1.jpg" width="200"> 
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/add_wrong_2.jpg" width="200"> 
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/add_wrong_3.jpg" width="200"> 
+
+添加课程成功后，课程表和笔记本均会更新
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/12.jpg" width="200"> 
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/13.jpg" width="200"> 
+
+由于现在位于图形学课程，因此此时选中一张瀑布图片并保存时，会自动加入新建的 **图形学笔记本**
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/14.jpg" width="200"> 
+
+* 修改课程
+单击课程表中的课程单元格，弹出修改页面，
