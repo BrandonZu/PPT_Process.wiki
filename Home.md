@@ -32,7 +32,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/5.jpg" width="200">  
 
-* 保存
+* 保存   
 点击 **保存** 按钮将图片保存至笔记本，由于目前无课程，因此自动保存至 **未分类笔记本**
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/6.jpg" width="200">  
@@ -82,13 +82,13 @@
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/14.jpg" width="200"> 
 
-* 修改课程
+* 修改课程   
 **单击** 课程表中单元格，弹出修改页面如下，正确输入信息即可完成修改
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/15.jpg" width="200"> 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/16.jpg" width="200"> 
 
-* 删除课程
+* 删除课程   
 **长按** 课程表中单元格超过0.5s，弹出删除确认界面
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/17.jpg" width="200"> 
