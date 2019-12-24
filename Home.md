@@ -54,8 +54,8 @@ PPT_Corrector is written in Swift 5, based on XCode 11.
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/9.jpg" width="200">  
 
-### 课程表
-课程表基础界面如下
+### 课程表界面
+课程表基本界面如下
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/10.jpg" width="200"> 
 
