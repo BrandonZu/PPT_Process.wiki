@@ -7,7 +7,8 @@ PPT_Corrector is written in Swift 5, based on XCode 11.
 2. ppt页面往往发生形变
 3. 课程结束后需要手动整合课程ppt
 ## Function Description
-**PPT修正器** 功能为根据拍摄ppt的时间和课程表，自动将获取的ppt保存到对应课程的笔记本，课程笔记本可导出为pdf文件。  
+**PPT修正器** 功能   
+> 根据拍摄ppt的时间和课程表，自动将获取的ppt保存到对应课程的笔记本，课程笔记本可导出为pdf文件。  
 **PPT修正器** 分为三个界面:
 ### 拍摄界面
 * 拍摄基础界面  
