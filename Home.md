@@ -1,6 +1,7 @@
 # PPT_Corrector
 > PPT_Corrector is a tool specially designed for taking photos of PPT in class. This tool is also the course project of iOS Development Course, 2019 Fall.
-## General Description
+PPT_Corrector is written in Swift 5, based on XCode 11.
+## Overview
 **PPT修正器** 是一个PPT矫正工具，想法来源于上课使用系统默认相机拍摄ppt时出现的问题：
 1. ppt页面占照片中的比例过小
 2. ppt页面往往发生形变
