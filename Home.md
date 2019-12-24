@@ -12,6 +12,7 @@
 * 拍摄基础界面  
 中间区域为图片预览区，显示修正过后的图片;下方为选择照片按钮，可以拍摄或从图片库选择图片;  
 上方标签标识了当前课程信息;右上角 **Save** 按钮用于保存图片到笔记本;  
+
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/1.jpg" width="200">  
 
 * 修正图片  
@@ -31,15 +32,26 @@
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/5.jpg" width="200">  
 
+* 保存
 点击 **保存** 按钮将图片保存至笔记本，由于目前无课程，因此自动保存至 **未分类笔记本**
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/6.jpg" width="200">  
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/8.jpg" width="200">  
 
 ### 笔记本界面
-笔记本基础界面如下
+笔记本基础界面如下  
+列表中包括所有存在课程的笔记本和一个默认的 **未分类笔记本**
+
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/7.jpg" width="200">  
 
+点击笔记本后，进入笔记详情界面，展示所有内容
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/8.jpg" width="200">  
+
+* 导出  
+点击 **导出** 按钮可以将笔记本导出为PDF文件
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/9.jpg" width="200">  
 
 ### 课程表
 课程表基础界面如下
