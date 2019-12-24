@@ -78,9 +78,21 @@
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/12.jpg" width="200"> 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/13.jpg" width="200"> 
 
-由于现在位于图形学课程，因此此时选中一张瀑布图片并保存时，会自动加入新建的 **图形学笔记本**
+现在时间处于图形学课程，此时选中一张 **瀑布** 图片并保存时，会自动加入新建的 **图形学笔记本**
 
 <img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/14.jpg" width="200"> 
 
 * 修改课程
-单击课程表中的课程单元格，弹出修改页面，
+**单击** 课程表中单元格，弹出修改页面如下，正确输入信息即可完成修改
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/15.jpg" width="200"> 
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/16.jpg" width="200"> 
+
+* 删除课程
+**长按** 课程表中单元格超过0.5s，弹出删除确认界面
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/17.jpg" width="200"> 
+
+点击确认，即可删除课程，同时对应的笔记本也会被删除
+
+<img src="https://raw.githubusercontent.com/wiki/BrandonZu/PPT_Process/18.jpg" width="200"> 
